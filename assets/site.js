@@ -90,6 +90,29 @@
     box.addEventListener('click', (e) => { if (e.target === box || e.target.closest('[data-close]')) box.close(); });
   }
 
+  // Projeye oranla: proje değeri seçilince paketin bu değere oranı
+  const calcBox = $('.calc-box');
+  if (calcBox) {
+    const tr = calcBox.dataset.lang === 'tr';
+    const price = Number(calcBox.dataset.price);
+    const range = $('#pv', calcBox), out = $('#pvOut', calcBox), ratio = $('#ratio', calcBox), note = $('#ratioNote', calcBox);
+    const loc = tr ? 'tr-TR' : 'en-GB';
+    const money = (n) => tr ? n.toLocaleString(loc) + ' £' : '£' + n.toLocaleString(loc);
+    const show = () => {
+      const v = Number(range.value);
+      const r = price / v;
+      out.textContent = money(v);
+      const pct = (r * 100).toLocaleString(loc, { minimumFractionDigits: 2, maximumFractionDigits: 3 });
+      ratio.textContent = tr ? '%' + pct : pct + '%';
+      const perMille = r * 1000;
+      if (tr) note.textContent = perMille < 1 ? 'Proje değerinin binde birinden az.' : 'Proje değerinin binde ' + perMille.toLocaleString(loc, { maximumFractionDigits: 1 }) + "'i.";
+      else note.textContent = perMille < 1 ? 'Less than £1 for every £1,000 of project value.' : '£' + perMille.toLocaleString(loc, { maximumFractionDigits: 1 }) + ' for every £1,000 of project value.';
+      range.style.setProperty('--fill', ((v - range.min) / (range.max - range.min) * 100) + '%');
+    };
+    range.addEventListener('input', show);
+    show();
+  }
+
   // Bölümler görünür olunca yumuşakça belirir
   const rv = $$('.rv');
   if ('IntersectionObserver' in window) {

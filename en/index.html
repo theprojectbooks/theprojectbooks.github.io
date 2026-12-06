@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kenan İtik · Project Books">
 <meta property="og:description" content="E-catalogues and sales content for property developers. Residential and commercial projects.">
-<meta property="og:image" content="https://theprojectbooks.github.io/assets/img/og-en.jpg?v=2">
+<meta property="og:image" content="https://theprojectbooks.github.io/assets/img/og-en.jpg?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -28,8 +28,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans:wght@400;500&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@500&family=Noto+Serif+Hebrew:wght@500&family=Noto+Naskh+Arabic:wght@500&display=swap&text=%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AC%D7%A2%D7%91%D7%A8%D7%99%D7%AA%D9%81%D8%A7%D8%B1%D8%B3%DB%8C" rel="stylesheet">
-<link rel="preload" as="image" href="../assets/img/hero-girne.webp" media="(min-width: 700px)">
-<link rel="stylesheet" href="../assets/style.css?v=7">
+<link rel="stylesheet" href="../assets/style.css?v=8">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -43,6 +42,7 @@
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span></span><b class="sr">Menu</b></button>
     <nav class="nav" id="nav" aria-label="Sections">
       <a href="#work">Work</a>
+      <a href="#why">Why us</a>
       <a href="#packages">Packages</a>
       <a href="#process">Process</a>
       <span class="lang" aria-label="Language"><a href="../" hreflang="tr" lang="tr">TR</a><i></i><a href="./" hreflang="en" lang="en" aria-current="page">EN</a></span>
@@ -56,21 +56,23 @@
 
   <!-- 1 · INTRO -->
   <section id="home" class="hero">
-    <picture>
-      <source media="(max-width: 699px)" srcset="../assets/img/hero-girne-m.webp">
-      <img src="../assets/img/hero-girne.webp" width="1920" height="1080" alt="" fetchpriority="high">
-    </picture>
     <div class="wrap">
-      <h1>We create <em><span class="nw">e‑catalogues</span> and sales content</em> for property developers.</h1>
-      <div class="hero-foot">
-        <p class="who"><b>Kenan İtik · Project Books</b><br>Residential and commercial projects</p>
+      <div class="hero-text">
+        <p class="label">Kenan İtik · Project Books</p>
+        <h1>Let someone who knows sales <em>turn your project into a book.</em></h1>
+        <p class="lead">E‑catalogues and sales content for property developers. Residential and commercial projects, in six languages.</p>
         <div class="cta">
           <a class="btn btn-gold" href="#work">View work <span class="ar"></span></a>
           <a class="btn btn-light" href="https://wa.me/905358531444" target="_blank" rel="noopener">WhatsApp</a>
         </div>
       </div>
+      <figure class="book" aria-label="Sample pages">
+        <img class="pg pg1" src="../assets/img/hero/yer.webp" width="1200" height="677" alt="Sample location page: beach and distances" fetchpriority="high">
+        <img class="pg pg2" src="../assets/img/hero/plan.webp" width="1200" height="677" alt="Sample floor plan page">
+        <img class="pg pg3" src="../assets/img/hero/kime.webp" width="1200" height="677" alt="Sample buyer page: whose home will it be?">
+        <figcaption>Sample pages</figcaption>
+      </figure>
     </div>
-    <p class="credit">Photo · North Cyprus Region Book, cover</p>
   </section>
 
   <!-- APPROACH -->
@@ -91,6 +93,36 @@
           <li class="all">Under one roof</li>
         </ul>
       </div>
+    </div>
+  </section>
+
+
+  <section id="value" class="section value dark">
+    <div class="wrap">
+      <div class="value-head rv">
+        <p class="label">Why it matters</p>
+        <h2>A multi‑million project deserves <em>more than an ordinary PDF.</em></h2>
+      </div>
+      <ol class="reasons">
+        <li class="rv"><span class="n">I</span><h3>Buyers meet your project on the page first.</h3><p>Many buyers get to know a project from its catalogue before they ever see the site. The first impression is made there.</p></li>
+        <li class="rv"><span class="n">II</span><h3>Missing information keeps a buyer waiting.</h3><p>If the plan, sizes or distances are missing, the buyer has to ask. If the answer is slow, they look at the next project on their list.</p></li>
+        <li class="rv"><span class="n">III</span><h3>Presentation shapes how the price is perceived.</h3><p>A scattered presentation makes a good project look ordinary. A carefully made book shows the work behind the price.</p></li>
+      </ol>
+      <div class="calc rv">
+        <div class="calc-text">
+          <p class="label">In proportion</p>
+          <h3>Next to your project, a catalogue is <em>a small line item.</em></h3>
+          <p>Choose your project value to see what the Full Showcase package represents.</p>
+        </div>
+        <div class="calc-box" data-lang="en" data-price="800">
+          <label for="pv">Project value</label>
+          <output id="pvOut" for="pv"></output>
+          <input type="range" id="pv" min="500000" max="20000000" step="250000" value="2000000">
+          <div class="ratio"><b id="ratio"></b><span>Full Showcase · from £800</span></div>
+          <p class="calc-note" id="ratioNote"></p>
+        </div>
+      </div>
+      <p class="value-close rv">The comparison that matters is not the price of the catalogue, but <em>the value a well‑told project</em> creates for the buyer.</p>
     </div>
   </section>
 
@@ -202,15 +234,31 @@
         <a class="btn btn-ink" href="../files/Kenan-Itik-Proje-Kitaplari-Tanitim.pdf" target="_blank" rel="noopener">Open the introduction book <span class="ar"></span></a>
         <small>PDF · Turkish edition · 2.9 MB</small>
       </div>
+    </div>
+  </section>
 
-      <!-- New work: replaces these cards once permission is given -->
-      <div class="next">
-        <p class="label">Coming next</p>
-        <div class="soon">
-          <article class="rv"><span class="n">03</span><div><b>New work</b><span>Coming soon</span></div></article>
-          <article class="rv"><span class="n">04</span><div><b>New work</b><span>Coming soon</span></div></article>
+  <section id="why" class="section why">
+    <div class="wrap">
+      <div class="why-head rv">
+        <p class="label">What sets us apart</p>
+        <h2>More than a designer: <em>a writer who knows sales.</em></h2>
+      </div>
+      <div class="founder rv">
+        <figure><img src="../assets/img/portre.webp" width="591" height="709" alt="Kenan İtik" loading="lazy"></figure>
+        <div class="founder-text">
+          <blockquote>Every day I talk to owners, buyers and investors. I know from inside the sale which question a buyer asks, which photo they stop at and what makes them pick up the phone.</blockquote>
+          <p>Project Books was built on that knowledge: we turn a developer's work into a book the buyer reads to the last page.</p>
+          <p class="sign"><b>Kenan İtik</b><span>Property consultant · Founder, Project Books</span></p>
         </div>
       </div>
+      <ol class="points">
+        <li class="rv"><span class="n">01</span><h3>From the field</h3><p>The catalogue is prepared not by a designer but by someone who sells every day. The book is built around real buyer questions.</p></li>
+        <li class="rv"><span class="n">02</span><h3>Every page is a sales sentence</h3><p>A beautiful page is not enough. The headline answers a question; the image proves the answer.</p></li>
+        <li class="rv"><span class="n">03</span><h3>We know the buyer</h3><p>Holidaymaker, family, investor, overseas buyer: each one gets a page of its own.</p></li>
+        <li class="rv"><span class="n">04</span><h3>In six languages</h3><p>Turkish, English, German, Greek, Hebrew and Persian. Right‑to‑left languages included.</p></li>
+        <li class="rv"><span class="n">05</span><h3>We don't invent information</h3><p>What isn't in your files isn't written. Missing details are requested with a one‑page list.</p></li>
+        <li class="rv"><span class="n">06</span><h3>Location, told with facts</h3><p>The location page rests on facts, not clichés: distances, travel times, nearby centres.</p></li>
+      </ol>
     </div>
   </section>
 
@@ -357,7 +405,7 @@
   <button type="button" data-close>Close ✕</button>
 </dialog>
 
-<script src="../assets/site.js?v=5" defer></script>
+<script src="../assets/site.js?v=8" defer></script>
 <script>addEventListener('load', () => { if (!window.__siteReady) document.documentElement.classList.remove('js'); });</script>
 </body>
 </html>
