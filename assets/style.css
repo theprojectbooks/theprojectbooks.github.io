@@ -466,3 +466,4 @@ em { font-style: italic; color: var(--gold-deep); }
   .founder figure { max-width: 320px; }
   .points { grid-template-columns: 1fr; }
 }
+.founder-text > p.brand-line { margin-top: 22px; }
